@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication - Login & Signup</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+
+        <!-- Auth Card -->
+        <div class="auth-card">
+            <!-- Login Form -->
+            <div class="form-container active" id="loginForm">
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Login to your account</p>
+
+                <form id="loginFormElement">
+                    <div class="input-group">
+                        <span class="input-icon">📧</span>
+                        <input type="email" id="loginEmail" placeholder="Email" required>
+                        <span class="error-message" id="loginEmailError"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="loginPassword" placeholder="Password" required>
+                        <button type="button" class="toggle-password" data-target="loginPassword">👁️</button>
+                        <span class="error-message" id="loginPasswordError"></span>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="link" id="showForgotPassword">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Login</button>
+
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="btn btn-social btn-google">
+                            <span>🔍</span> Login with Google
+                        </button>
+                        <button type="button" class="btn btn-social btn-github">
+                            <span>🐙</span> Login with GitHub
+                        </button>
+                    </div>
+
+                    <p class="form-footer">
+                        Don't have an account? <a href="#" class="link" id="showSignup">Sign Up</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- Signup Form -->
+            <div class="form-container" id="signupForm">
+                <h2>Create Account</h2>
+                <p class="subtitle">Sign up to get started</p>
+
+                <form id="signupFormElement">
+                    <div class="input-group">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="signupName" placeholder="Full Name" required>
+                        <span class="error-message" id="signupNameError"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <span class="input-icon">📧</span>
+                        <input type="email" id="signupEmail" placeholder="Email" required>
+                        <span class="error-message" id="signupEmailError"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="signupPassword" placeholder="Password" required>
+                        <button type="button" class="toggle-password" data-target="signupPassword">👁️</button>
+                        <span class="error-message" id="signupPasswordError"></span>
+                        <div class="password-strength" id="passwordStrength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text"></span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                        <button type="button" class="toggle-password" data-target="signupConfirmPassword">👁️</button>
+                        <span class="error-message" id="signupConfirmPasswordError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Sign Up</button>
+
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="btn btn-social btn-google">
+                            <span>🔍</span> Sign up with Google
+                        </button>
+                        <button type="button" class="btn btn-social btn-github">
+                            <span>🐙</span> Sign up with GitHub
+                        </button>
+                    </div>
+
+                    <p class="form-footer">
+                        Already have an account? <a href="#" class="link" id="showLogin">Login</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- Forgot Password Form -->
+            <div class="form-container" id="forgotPasswordForm">
+                <h2>Reset Password</h2>
+                <p class="subtitle">Enter your email to reset password</p>
+
+                <form id="forgotPasswordFormElement">
+                    <div class="input-group">
+                        <span class="input-icon">📧</span>
+                        <input type="email" id="forgotEmail" placeholder="Email" required>
+                        <span class="error-message" id="forgotEmailError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Reset Link</button>
+
+                    <p class="form-footer">
+                        Remember your password? <a href="#" class="link" id="backToLogin">Login</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
